@@ -1,0 +1,23 @@
+ai_env/
+__pycache__/
+*.pyc
+*.pkl
+*.h5
+*.log
+*.csv
+*.sqlite
+*.db
+
+# Python
+*.egg-info/
+.env
+.venv/
+.ipynb_checkpoints
+
+# Data folders to ignore
+data/raw/
+data/processed/
+
+# Model outputs
+models/
+outputs/
